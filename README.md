@@ -1,8 +1,6 @@
 # Lineage-Aware Multi-Agent Governance Surface
 
-A selected, public structural account of how routing, review independence,
-capacity, evidence, convergence, and retained human authority were handled in a
-high-intensity multi-agent working environment.
+When several agents work on the same task, getting an answer back does not show that the requested outcome was verified. This public account describes how one multi-agent working environment distinguished execution, review, and acceptance, and which decisions remained with people.
 
 - **Status:** Public Draft / Independent Review
 - **Maturity:** Operator-derived, operationally exercised, externally unvalidated

@@ -254,3 +254,10 @@ this file are defined in `AGENTS.md`.
 - Pre-append inventory: Main observed at 5748c2aa17e009a0095ad62d748ad4db222dc591; historical branches for PRs #1-#4 are merged_via_pr_or_squash, with no unresolved non-bot work or dependency queue identified.
 - Verification: Public main text re-read and matched to the pinned base; complete two-file diff inspected for claim strength, local paths, credentials, personal data, and private topology. UTF-8, local links, prose symbol hygiene, whitespace, and append-only worklog checks passed. No runtime or failover verification is claimed.
 - Candidate identity: GOVERNANCE_SURFACE.md SHA-256 190bdbe431ac6094c56b7f045a50275e3688c59d668d1068540f109489e03acb. Copilot request and response are to be recorded after the PR exists. Review readiness is not merge approval.
+
+## 2026-12-04 - Plain-language README introduction
+
+- Agent-assisted edit: revised only the opening paragraph of `README.md` for first-time readers.
+- Review: independent editorial review checked clarity, claim scope, and unnecessary disclosure. Wording was kept within the existing public scope.
+- Checks: the existing worklog text was preserved; only this entry was appended. No code, workflows, or conceptual specification changed. No runtime tests were applicable.
+- Scope: this edit does not establish validation, adoption, or a change in status.
